@@ -49,3 +49,4 @@ class TestGetMaskAccount:
         """Короткий номер счета вызывает ошибку"""
         with pytest.raises(ValueError, match="Номер счета слишком короткий"):
             get_mask_account("123")
+            #Мои тесты
